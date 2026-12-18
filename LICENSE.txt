@@ -1,0 +1,32 @@
+Bssball Public Verifier License v1.0
+18 Dec 2026
+
+Copyright (c) 2026 Bssball. All rights reserved.
+
+1. Permission
+
+Bssball grants you a limited, non-exclusive license to download, execute,
+copy and redistribute official Bssball public verifier artifacts and their
+accompanying manifests, in unmodified form only, solely to verify Bssball
+game records. This license is proprietary. Bssball reserves all rights
+that it does not expressly grant.
+
+2. Limits
+
+This license grants no right to obtain or use the verifier source code.
+It grants no rights to Bssball trademarks, services or data. You may not
+represent any modified artifact or manifest as an official Bssball release.
+
+3. Disclaimer of warranty
+
+To the fullest extent permitted by applicable law, Bssball provides the
+artifacts and manifests "as is", without any express or implied warranty,
+including warranties of accuracy, merchantability, fitness for a particular
+purpose and non-infringement.
+
+4. Limitation of liability
+
+To the fullest extent permitted by applicable law, Bssball disclaims all
+liability for any damages arising from the use of, inability to use or
+reliance on the artifacts, manifests or verification results, even if
+advised of the possibility of such damages.
